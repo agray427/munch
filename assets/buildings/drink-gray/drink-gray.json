@@ -1,0 +1,229 @@
+{
+	"textures": [
+		{
+			"image": "drink-gray.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2044,
+				"h": 2283
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "10.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1280,
+						"h": 1280
+					},
+					"spriteSourceSize": {
+						"x": 182,
+						"y": 443,
+						"w": 916,
+						"h": 757
+					},
+					"frame": {
+						"x": 2,
+						"y": 2,
+						"w": 916,
+						"h": 757
+					}
+				},
+				{
+					"filename": "09.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1280,
+						"h": 1280
+					},
+					"spriteSourceSize": {
+						"x": 299,
+						"y": 443,
+						"w": 714,
+						"h": 757
+					},
+					"frame": {
+						"x": 922,
+						"y": 2,
+						"w": 714,
+						"h": 757
+					}
+				},
+				{
+					"filename": "04.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1280,
+						"h": 1280
+					},
+					"spriteSourceSize": {
+						"x": 510,
+						"y": 443,
+						"w": 402,
+						"h": 757
+					},
+					"frame": {
+						"x": 1640,
+						"y": 2,
+						"w": 402,
+						"h": 757
+					}
+				},
+				{
+					"filename": "08.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1280,
+						"h": 1280
+					},
+					"spriteSourceSize": {
+						"x": 401,
+						"y": 443,
+						"w": 612,
+						"h": 757
+					},
+					"frame": {
+						"x": 2,
+						"y": 763,
+						"w": 612,
+						"h": 757
+					}
+				},
+				{
+					"filename": "07.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1280,
+						"h": 1280
+					},
+					"spriteSourceSize": {
+						"x": 489,
+						"y": 443,
+						"w": 524,
+						"h": 757
+					},
+					"frame": {
+						"x": 2,
+						"y": 1524,
+						"w": 524,
+						"h": 757
+					}
+				},
+				{
+					"filename": "05.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1280,
+						"h": 1280
+					},
+					"spriteSourceSize": {
+						"x": 489,
+						"y": 443,
+						"w": 444,
+						"h": 757
+					},
+					"frame": {
+						"x": 530,
+						"y": 1524,
+						"w": 444,
+						"h": 757
+					}
+				},
+				{
+					"filename": "06.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1280,
+						"h": 1280
+					},
+					"spriteSourceSize": {
+						"x": 489,
+						"y": 443,
+						"w": 444,
+						"h": 757
+					},
+					"frame": {
+						"x": 618,
+						"y": 763,
+						"w": 444,
+						"h": 757
+					}
+				},
+				{
+					"filename": "01.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1280,
+						"h": 1280
+					},
+					"spriteSourceSize": {
+						"x": 510,
+						"y": 752,
+						"w": 402,
+						"h": 448
+					},
+					"frame": {
+						"x": 1066,
+						"y": 763,
+						"w": 402,
+						"h": 448
+					}
+				},
+				{
+					"filename": "02.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1280,
+						"h": 1280
+					},
+					"spriteSourceSize": {
+						"x": 510,
+						"y": 752,
+						"w": 402,
+						"h": 448
+					},
+					"frame": {
+						"x": 1472,
+						"y": 763,
+						"w": 402,
+						"h": 448
+					}
+				},
+				{
+					"filename": "03.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1280,
+						"h": 1280
+					},
+					"spriteSourceSize": {
+						"x": 510,
+						"y": 752,
+						"w": 402,
+						"h": 448
+					},
+					"frame": {
+						"x": 1066,
+						"y": 1215,
+						"w": 402,
+						"h": 448
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "http://github.com/odrick/free-tex-packer-core",
+		"version": "0.3.8"
+	}
+}

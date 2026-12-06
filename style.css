@@ -1,3 +1,13 @@
+/* The game's display font (SIL Open Font License, see fonts/LilitaOne-OFL.txt).
+   Bundled so titles and buttons look the same on every device. */
+@font-face {
+    font-family: "Lilita One";
+    src: url("fonts/lilita-one.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
 html {
     background-color: #7ec8f0;
 }
@@ -59,7 +69,7 @@ body {
     top: 40%;
     transform: translateY(-50%);
     text-align: center;
-    font: 84px "Arial Black", Arial, sans-serif;
+    font: 84px "Lilita One", "Arial Black", Arial, sans-serif;
     font-size: calc(84px * var(--s));
     line-height: 1.2;
     color: #fff;
@@ -88,7 +98,7 @@ body {
     right: 0;
     top: calc(40% + 84px * var(--s) + max(28px, calc(40px * var(--s))) + 12px * var(--s));
     text-align: center;
-    font: 20px "Arial Black", Arial, sans-serif;
+    font: 20px "Lilita One", "Arial Black", Arial, sans-serif;
     font-size: max(15px, calc(20px * var(--s)));
     color: #fff;
     -webkit-text-stroke: max(2px, calc(3px * var(--s))) #5a3c1e;
