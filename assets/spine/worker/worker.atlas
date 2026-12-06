@@ -1,0 +1,15 @@
+worker.png
+size:137,84
+filter:Linear,Linear
+pma:true
+01/body
+bounds:88,34,48,47
+offsets:8,9,64,64
+rotate:90
+01/hand
+bounds:88,18,14,14
+offsets:1,1,16,16
+01/head
+bounds:2,2,80,84
+offsets:8,6,96,96
+rotate:90
