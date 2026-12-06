@@ -28,3 +28,69 @@ body {
     height: 100%;
     display: block;
 }
+
+/* Splash: mirrors the Preloader scene (sky, hill, title, empty bar) so the
+   page never sits blank while the code downloads. --s is the game's uiScale
+   (short edge / 720, clamped to 0.6..1.4), set by a script in index.html. */
+#splash {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    background: linear-gradient(#5fb7ea, #d8f0fb);
+    transition: opacity 0.25s;
+    z-index: 2;
+}
+#splash.gone { opacity: 0; pointer-events: none; }
+#splash .hill {
+    position: absolute;
+    left: 50%;
+    width: 220%;
+    height: 100%;
+    top: 74%;
+    border-radius: 50%;
+    transform: translateX(-50%);
+    background: #6cc04a;
+}
+#splash .hill.dark { top: 71%; height: 102%; background: #4f9e2f; }
+#splash .title {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 40%;
+    transform: translateY(-50%);
+    text-align: center;
+    font: 84px "Arial Black", Arial, sans-serif;
+    font-size: calc(84px * var(--s));
+    line-height: 1.2;
+    color: #fff;
+    -webkit-text-stroke: calc(12px * var(--s)) #5a3c1e;
+    paint-order: stroke fill;
+}
+#splash .bar {
+    --h: max(28px, calc(40px * var(--s)));
+    --rim: max(3px, calc(var(--h) * 0.13));
+    position: absolute;
+    left: 50%;
+    top: calc(40% + 84px * var(--s));
+    width: min(70%, calc(460px * var(--s)));
+    height: var(--h);
+    transform: translateX(-50%);
+    box-sizing: content-box;
+    border: var(--rim) solid #fff;
+    margin: calc(-1 * var(--rim)) 0 0 0;
+    border-radius: 999px;
+    background: #4a2810;
+    box-shadow: 0 4px 0 rgba(61, 36, 18, 0.25);
+}
+#splash .label {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: calc(40% + 84px * var(--s) + max(28px, calc(40px * var(--s))) + 12px * var(--s));
+    text-align: center;
+    font: 20px "Arial Black", Arial, sans-serif;
+    font-size: max(15px, calc(20px * var(--s)));
+    color: #fff;
+    -webkit-text-stroke: max(2px, calc(3px * var(--s))) #5a3c1e;
+    paint-order: stroke fill;
+}

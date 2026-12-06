@@ -1,19 +1,37 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head><meta name="robots" content="noindex" />
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="./favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
     <link rel="stylesheet" href="./style.css">
-    <meta name="robots" content="noindex" />
     <title>Munch</title>
-  <script type="module" crossorigin src="./assets/index-ntvy4O7S.js"></script>
+  <script type="module" crossorigin src="./assets/index-BU4bVsLU.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/phaser-DFU47lSZ.js">
 </head>
 
 <body>
     <div id="app">
         <div id="game-container"></div>
+        <!-- Shown until the game draws its own loading screen (same layout). -->
+        <div id="splash" aria-label="Loading">
+            <div class="hill dark"></div>
+            <div class="hill"></div>
+            <div class="title">Munch</div>
+            <div class="bar"></div>
+            <div class="label">Loading…</div>
+        </div>
     </div>
+    <script>
+        (function () {
+            var app = document.getElementById('app');
+            var fit = function () {
+                var s = Math.min(app.clientWidth, app.clientHeight) / 720;
+                app.style.setProperty('--s', String(Math.min(1.4, Math.max(0.6, s))));
+            };
+            fit();
+            window.addEventListener('resize', fit);
+        })();
+    </script>
 </body>
 </html>
